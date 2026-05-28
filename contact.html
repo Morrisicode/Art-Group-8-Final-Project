@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with DevForge — start a project, ask a question, or just say hello." />
+  <meta name="keywords" content="contact DevForge, hire developers, software project inquiry" />
+  <title>Contact — DevForge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<div class="page-wrapper">
+
+  <!-- ── NAV ── -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo">Dev<span>Forge</span></a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- ── PAGE HERO ── -->
+    <header class="page-hero" aria-labelledby="contact-page-title">
+      <div class="section-tag">Get in Touch</div>
+      <h1 class="section-title" id="contact-page-title">Let's <em>Talk</em></h1>
+      <p class="section-sub">
+        Have a project in mind, a question about our process, or just want to
+        say hello? We're all ears.
+      </p>
+    </header>
+
+    <!-- ── CONTACT LAYOUT ── -->
+    <section>
+      <div class="contact-layout reveal">
+
+        <!-- Left: info -->
+        <aside class="contact-info" aria-label="Contact information">
+          <h2>We'd love to hear from you</h2>
+          <p>
+            Whether you're a startup looking for your first engineering partner or
+            an enterprise needing specialist expertise — we'll find the right fit.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6.5A2.5 2.5 0 015.5 4h13A2.5 2.5 0 0121 6.5v11A2.5 2.5 0 0118.5 20h-13A2.5 2.5 0 013 17.5v-11z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M4.5 6.8l7.2 5.1 7.2-5.1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Email</div>
+                <div class="contact-item__value">hello@devforge.io</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.86 19.86 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.86 19.86 0 01-3.07-8.63A2 2 0 014.09 2h3a2 2 0 012 1.72c.12 1.05.38 2.07.78 3.03a2 2 0 01-.45 2.11L9.91 10.09a16 16 0 006 6l1.23-1.23a2 2 0 012.11-.45c.96.4 1.98.66 3.03.78A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Phone</div>
+                <div class="contact-item__value">+1 (555) 012-3456</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s8-4.5 8-10a8 8 0 10-16 0c0 5.5 8 10 8 10z" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="12" cy="11" r="2" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Location</div>
+                <div class="contact-item__value">San Francisco, CA & Remote</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M12 7v6l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Response Time</div>
+                <div class="contact-item__value">Within 1 business day</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right: form -->
+        <div class="contact-form-box">
+          <h3>Send us a message</h3>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Your Name *</label>
+                <input type="text" id="cName" name="name" placeholder="Jane Smith" autocomplete="name" maxlength="80" />
+                <span class="field-error" id="cNameErr" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email Address *</label>
+                <input type="email" id="cEmail" name="email" placeholder="jane@company.com" autocomplete="email" />
+                <span class="field-error" id="cEmailErr" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom:1rem">
+              <label for="cSubject">Subject</label>
+              <input type="text" id="cSubject" name="subject" placeholder="Project inquiry, general question…" maxlength="120" />
+            </div>
+
+            <div class="form-group" style="margin-bottom:1.25rem">
+              <label for="cMessage">Message *</label>
+              <textarea id="cMessage" name="message" rows="5" placeholder="Tell us about your project or question…" maxlength="1200"></textarea>
+              <span class="field-error" id="cMessageErr" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+              Send Message →
+            </button>
+          </form>
+
+          <!-- Success state (shown by JS) -->
+          <div class="form-success" id="formSuccess" aria-live="polite">
+            <div class="icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 6L9 17l-5-5" stroke="#12A04A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </div>
+            <h4>Message sent!</h4>
+            <p>Thanks for reaching out. We'll get back to you within one business day.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer__logo">Dev<span>Forge</span></div>
+    <p class="footer__copy">© <span class="js-year"></span> DevForge Inc. All rights reserved.</p>
+    <nav class="footer__links" aria-label="Footer links">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+</div><!-- /page-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>

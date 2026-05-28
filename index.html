@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevForge — A modern software development studio crafting high-performance digital products." />
+  <meta name="keywords" content="web development, software agency, UI design, mobile apps, DevForge" />
+  <title>DevForge — Build the Future</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Animated canvas background -->
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<div class="page-wrapper">
+
+  <!-- ── NAV ── -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo">Dev<span>Forge</span></a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav -->
+  <nav class="nav__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__eyebrow">Software Development Studio</div>
+        <h1 class="hero__title" id="hero-title">
+          We Build<br><em>Digital Products</em><br>That Matter
+        </h1>
+        <p class="hero__desc">
+          From sleek interfaces to robust backends — DevForge crafts software
+          that's fast, scalable, and built to outlast the hype cycle.
+        </p>
+        <div class="hero__actions">
+          <a href="contact.html" class="btn btn-primary">Start a Project →</a>
+          <a href="team.html" class="btn btn-outline">Meet the Team</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <svg width="14" height="20" viewBox="0 0 14 20" fill="none"><rect x="1" y="1" width="12" height="18" rx="6" stroke="#6e6d6a" stroke-width="1.5"/><circle cx="7" cy="6" r="2" fill="#f5a623"/></svg>
+        Scroll to explore
+      </div>
+    </section>
+
+    <!-- ── STATS STRIP ── -->
+    <div class="stats" aria-label="Company statistics">
+      <div class="stat reveal">
+        <div class="stat__num">120<span>+</span></div>
+        <div class="stat__label">Projects Shipped</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num">98<span>%</span></div>
+        <div class="stat__label">Client Satisfaction</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num">8<span>yr</span></div>
+        <div class="stat__label">In the Industry</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat__num">40<span>+</span></div>
+        <div class="stat__label">Team Members</div>
+      </div>
+    </div>
+
+    <!-- ── SERVICES ── -->
+    <section aria-labelledby="services-title">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title" id="services-title">
+        Full-Stack Expertise,<br><em>Zero Compromise</em>
+      </h2>
+      <p class="section-sub">
+        We operate across the entire product lifecycle — from early wireframes
+        to production deployments and beyond.
+      </p>
+      <div class="services-grid">
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" fill="currentColor"/></svg>
+          </span>
+          <h3>Web Development</h3>
+          <p>Modern, performant web apps built with the right tool for the job — React, Next.js, or vanilla when speed demands it.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="2" width="12" height="20" rx="2" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="12" cy="18" r="1" fill="currentColor"/></svg>
+          </span>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform iOS and Android experiences that feel native, load fast, and actually keep users engaged.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3a7 7 0 100 14 2 2 0 110-4 3 3 0 100-6z" fill="currentColor"/></svg>
+          </span>
+          <h3>UI/UX Design</h3>
+          <p>Design systems, prototypes, and pixel-perfect interfaces that balance beauty with ruthless usability.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 16.5A4.5 4.5 0 0015.5 12H14a4 4 0 10-7.9 1.2A3.5 3.5 0 006 19h13a1 1 0 00.9-.6z" fill="currentColor"/></svg>
+          </span>
+          <h3>Cloud & DevOps</h3>
+          <p>Scalable infrastructure on AWS, GCP, or Azure. CI/CD pipelines, container orchestration, zero-downtime deploys.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="10" width="12" height="8" rx="1.5" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M8 10V8a4 4 0 018 0v2" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Security Audits</h3>
+          <p>Penetration testing, code reviews, and security hardening so your product ships without costly surprises.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="11" width="3" height="7" fill="currentColor"/><rect x="10.5" y="7" width="3" height="11" fill="currentColor"/><rect x="17" y="3" width="3" height="15" fill="currentColor"/></svg>
+          </span>
+          <h3>Data & Analytics</h3>
+          <p>Pipelines, dashboards, and machine-learning integrations that turn your raw data into actionable insight.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── CTA STRIP ── -->
+    <section style="text-align:center; padding: 5rem 5%;">
+      <p class="section-tag">Ready?</p>
+      <h2 class="section-title reveal" style="margin: 0 auto 1rem;">Let's build something <em>great</em>.</h2>
+      <p class="section-sub reveal" style="margin: 0 auto 2rem;">Drop us a line and we'll get back to you within one business day.</p>
+      <a href="contact.html" class="btn btn-primary reveal" style="margin:0 auto">Get in Touch →</a>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer__logo">Dev<span>Forge</span></div>
+    <p class="footer__copy">© <span class="js-year"></span> DevForge Inc. All rights reserved.</p>
+    <nav class="footer__links" aria-label="Footer links">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+</div><!-- /page-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>
