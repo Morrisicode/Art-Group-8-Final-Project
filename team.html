@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the DevForge team — the talented developers, designers, and strategists who make it all happen." />
+  <meta name="keywords" content="DevForge team, developers, designers, software engineers" />
+  <title>Team — DevForge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<div class="page-wrapper">
+
+  <!-- ── NAV ── -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo">Dev<span>Forge</span></a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- ── PAGE HERO ── -->
+    <header class="page-hero" aria-labelledby="team-page-title">
+      <div class="section-tag">The People</div>
+      <h1 class="section-title" id="team-page-title">Meet the <em>Team</em></h1>
+      <p class="section-sub">
+        Builders, thinkers, and problem-solvers united by one goal —
+        shipping products that make a real difference.
+      </p>
+    </header>
+
+    <!-- Add-member form removed: members come from source-defined data -->
+
+    <!-- ── TEAM GRID ── -->
+    <section aria-labelledby="current-team-title">
+      <div class="section-tag">Current Roster</div>
+      <h2 class="section-title" id="current-team-title">Our <em>People</em></h2>
+      <p class="section-sub">
+        Members are defined in the site's source code and displayed here.
+      </p>
+      <!-- JS populates this grid -->
+      <div class="team-grid" id="teamGrid" role="list" aria-live="polite" aria-label="Team members"></div>
+    </section>
+
+  </main>
+
+  <!-- Member detail modal (injected from source) -->
+  <div id="memberModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="memberModalTitle">
+    <div class="modal__backdrop" data-action="close"></div>
+    <div class="modal__dialog" role="document">
+      <button class="modal__close" aria-label="Close member details" data-action="close">✕</button>
+      <img src="images/members/placeholder.svg" alt="Member photo" class="modal__img" id="modalImg">
+      <div class="modal__content">
+        <h3 id="memberModalTitle" class="modal__title">Member Name</h3>
+        <div class="modal__role" id="memberModalRole">Role</div>
+        <div class="modal__bio" id="memberModalBio">Bio</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer__logo">Dev<span>Forge</span></div>
+    <p class="footer__copy">© <span class="js-year"></span> DevForge Inc. All rights reserved.</p>
+    <nav class="footer__links" aria-label="Footer links">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+</div><!-- /page-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>

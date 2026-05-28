@@ -1,0 +1,5 @@
+[
+  { "id": "alex", "name": "Alxander Singbeh", "role": "Lead Engineer", "bio": "Builds resilient, scalable backends and mentors the engineering team.", "img": "images/members/Alexander Singbeh.png" },
+  { "id": "casey", "name": "Jeremiah Duco", "role": "Product Designer", "bio": "Designs delightful interfaces and user flows.", "img": "images/members/JEREMIAH DUCO.png" },
+  { "id": "sam", "name": "Tudor M Luogon", "role": "Data Engineer", "bio": "Pipelines, ETL, and ML infrastructure.", "img": "images/members/pic.png" }
+]
